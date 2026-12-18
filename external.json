@@ -163,10 +163,10 @@
   ],
   "free_tip": {
     "country": "Call Us: 0728832598",
-    "league": " International Clubs, UEFA Conference League ",
-    "time": " Today 23:00 EAT ",
-    "teamA": " Crvena Zvezda  ",
-    "teamB": " Trabzonspor  ",
+    "league": " Turkiye, Super Lig ",
+    "time": " Today 8:00 EAT ",
+    "teamA": " Kasimpasa Istanbul  ",
+    "teamB": " Fenerbahce  ",
     "pick": "Pick: OVER 2.5 ",
     "confidence": "98"
   
@@ -205,45 +205,48 @@
   ],
   
    "tips": {
-    "draw1": [ { "teamA": " Bandari   ", "teamB": "  Mara Sugar Fc ", "tip": "Draw", "odds": "3.50" } ],
+    "draw1": [ { "teamA": " Al Mehalla   ", "teamB": "  El Sekka El Hadid  ", "tip": "Draw", "odds": "3.50" } ],
     
     "draw2": 
-    [ { "teamA": " Aps Bomet Fc  ", "teamB": " Tusker  ", "tip": "Draw", "odds": "3.50" }, 
-      { "teamA": " Shams Azar Qazvin  ", "teamB": " Mes Shahr-e Babak ", "tip": "Draw", "odds": "3.65" } ],
+    [ { "teamA": " El Mansurah  ", "teamB": " Proxy Sc   ", "tip": "Draw", "odds": "3.50" }, 
+      { "teamA": " Olympique Akbou  ", "teamB": " Es Setif ", "tip": "Draw", "odds": "3.65" } ],
     
     "odds2": 
-    [ { "teamA": " Crvena Zvezda   ", "teamB": " Trabzonspor  ", "tip": " OVER 2.5 ", "odds": " 1.76 " }, 
-      { "teamA": " Braga  ", "teamB": "  Kf Egnatia Rrogozhine  ", "tip": " OVER 2.5 ", "odds": " 1.67 " } ],
+    [ { "teamA": " Kasimpasa Istanbul   ", "teamB": " Fenerbahce  ", "tip": " OVER 2.5 ", "odds": " 1.66 " }, 
+      { "teamA": " Ca Pontarlier  ", "teamB": "  Saint-etienne  ", "tip": " OVER 2.5 ", "odds": " 1.87 " } ],
     
     "odds3": 
-    [ { "teamA": " Ajax   ", "teamB": "  Getafe  ", "tip": " 1 ", "odds": " 1.55 " },  
-      { "teamA": " Kauno Zalgiris  ", "teamB": " Freiburg ", "tip": " OVER 2.5 ", "odds": " 1.75 " } ],
+    [ { "teamA": " Bursaspor    ", "teamB": "  Umraniyespor  ", "tip": " OVER 2.5 ", "odds": " 1.60 " },  
+      { "teamA": " De Graafschap  ", "teamB": " Heracles Almelo ", "tip": " 2 ", "odds": " 1.75 " } ],
     
     "odds4": 
-    [ { "teamA": " Panathinaikos  ", "teamB": " Brighton ", "tip": " 2 ", "odds": " 1.54 " }, 
-      { "teamA": " Ajax  ", "teamB": "  Getafe ", "tip": " HT1 - OVER 1.5 ", "odds": " 2.27 " },
-      { "teamA": " Lugano   ", "teamB": "  St. Truidense Vv  ", "tip": " 1 ", "odds": " 2.20 " } ],
+    [ { "teamA": " Fc Aarau  ", "teamB": " Winterthur ", "tip": " OVER 2.5 ", "odds": " 1.55 " }, 
+      { "teamA": " Us Lecce   ", "teamB": "  Inter Milan ", "tip": " OVER 2.5 ", "odds": " 1.57 " },
+      { "teamA": " Amed Sportif Faaliyetler   ", "teamB": "  Goztepe Izmir  ", "tip": " 1 ", "odds": " 1.95 " } ],
     
     "odds5": 
-    [ { "teamA": " Fk Borac Banja Luka ", "teamB": " Riga Fc  ", "tip": " 1 ", "odds": " 1.95 " }, 
-      { "teamA": " Kauno Zalgiris ", "teamB": "Freiburg ", "tip": " OVER 2.5 ", "odds": " 1.75 " },
-      { "teamA": " Pafos ", "teamB": "  Hearts ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
-      { "teamA": " Kaa Gent ", "teamB": " Sk Brann ", "tip": " OVER 2.5 ", "odds": " 1.60 " } ],
+    [ { "teamA": " Telstar  ", "teamB": " Willem Ii Tilburg  ", "tip": " GG ", "odds": " 1.70 " }, 
+      { "teamA": " Kuwait ", "teamB": " Kazma ", "tip": " OVER 2.5 ", "odds": " 1.65 " },
+      { "teamA": " West Ham U21 ", "teamB": "  Leeds U21 ", "tip": " 1 ", "odds": " 2.15 " },
+      { "teamA": " Amed Sportif Faaliyetler ", "teamB": " Goztepe Izmir ", "tip": " 1 ", "odds": " 2.60 " } ],
     
     "vip1000": 
-    [ { "teamA": " Ajax ", "teamB": " Getafe ", "tip": " 1 ", "odds": " 1.50 " }, 
-      { "teamA": " Kauno Zalgiris ", "teamB": " Freiburg  ", "tip": " OVER 2.5 ", "odds": " 1.78 " }, 
+    [ { "teamA": " Telstar ", "teamB": " Willem Ii Tilburg ", "tip": " GG ", "odds": " 1.70 " }, 
+      { "teamA": " Kuwait ", "teamB": " Kazma  ", "tip": " OVER 2.5 ", "odds": " 1.68 " }, 
       { "teamA": " Panathinaikos   ", "teamB": " Brighton ", "tip": " 2  ", "odds": " 1.98 " }, 
-      { "teamA": " Kaa Gent  ", "teamB": "  Sk Brann  ", "tip": " OVER 2.5 ", "odds": " 1.65 " }, 
-      { "teamA": " Fc Lugano  ", "teamB": " St. Truidense Vv    ", "tip": " 1  ", "odds": " 2.40 " }, 
-      { "teamA": " Bandari  ", "teamB": "  Mara Sugar Fc   ", "tip": " DRAW ", "odds": " 3.15 " }, 
-      { "teamA": " Crvena Zvezda  ", "teamB": " Trabzonspor  ", "tip": " OVER 2.5  ", "odds": " 1.75 " }, 
-      { "teamA": " Fk Borac Banja Luka ", "teamB": "  Riga Fc  ", "tip": " 1 ", "odds": " 2.20 " } ],
+      { "teamA": " Amed Sportif Faaliyetler  ", "teamB": " Goztepe  ", "tip": " 1 ", "odds": " 2.65 " }, 
+      { "teamA": " West Ham U21  ", "teamB": "  Leeds United U21  ", "tip": " 1  ", "odds": " 2.10 " }, 
+      { "teamA": " Lecce ", "teamB": "  Inter Milan    ", "tip": " OVER 2.5 ", "odds": " 1.60 " }, 
+      { "teamA": " Aarau   ", "teamB": " Winterthur  ", "tip": " OVER 2.5  ", "odds": " 1.55 " }, 
+      { "teamA": " Bursaspor   ", "teamB": " Umraniyespor  ", "tip": " OVER 2.5  ", "odds": " 1.60 " }, 
+      { "teamA": " Ca Pontarlier  ", "teamB": " Saint-etienne   ", "tip": " OVER 2.5  ", "odds": " 1.90 " }, 
+      { "teamA": " Kasimpasa Istanbul  ", "teamB": " Fenerbahce   ", "tip": " OVER 2.5  ", "odds": " 1.60 " },
+      { "teamA": " De Graafschap ", "teamB": "  Heracles Almelo  ", "tip": " 2 ", "odds": " 1.78 " } ],
     
     "jackpot-sportpesa-jackpot-1-slip": 
-    { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 "] },
+    { "slips": [" JP#112X1X12XX121 "] },
     "jackpot-sportpesa-jackpot-2-slips": 
-    { "slips": [" JP# X,2,2,1,2,2,X,1,2,1,1,X,1 ", " JP# 1,2,2,1,2,2,1,X,2,1,1,2,X "] },
+    { "slips": [" JP#112X1X12XX121 ", " JP#1X2111121XX21 "] },
     
     "jackpot-mega-jackpot-1-slip": 
     { "slips": [" Mjp#2xx121x2211121x12 "] },
